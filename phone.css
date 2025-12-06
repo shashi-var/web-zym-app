@@ -1,0 +1,66 @@
+
+body{
+    background-color: rgb(255, 0, 144);
+}
+
+
+/*Navigation bar*/
+
+#navbar{
+    flex-direction: column;
+    padding: 0px 82px;
+}
+#navbar ul li a{
+    font-size: 1rem;
+    padding: 0px 7px;
+}
+
+/*Home section*/
+.home::before{
+    
+}
+.home{
+    height: 724px;
+    padding: 17px 17p;
+}
+
+/*Services section*/
+#services{
+        flex-direction: column;
+}
+
+/*Client section*/
+
+#clients{
+    overflow: hidden;
+}
+
+/*Contact us section*/
+
+/* Footer */
+/* Utility Classes */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
